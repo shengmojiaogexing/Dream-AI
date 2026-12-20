@@ -2,6 +2,12 @@
 
 面向 Photoshop UXP 的 AI 修图、生成、回图与本地创意工具面板。
 
+## 使用入口
+
+- Photoshop 面板：用 Adobe UXP Developer Tools 加载仓库根目录的 [`manifest.json`](manifest.json)。使用方法见[使用说明](%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)和[完整教程](%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.html)。
+- H5 / PWA：查看独立的 [H5 部署说明](H5-%E9%83%A8%E7%BD%B2%E8%AF%B4%E6%98%8E.md)，无需加载 Photoshop 插件。
+- 提示词同步：查看[预设同步服务说明](server/presets/README.md)，这个服务不属于面板本体。
+
 ## 职责
 
 - 提供图像生成、任务等待/重试、生成记录和提示词预设界面。
@@ -26,7 +32,7 @@
 ## 目录
 
 ```text
-Dream-ps-ai/
+仓库根目录/
 ├── index.html                         # UXP 面板入口；视图模板 + 内联样式
 ├── manifest.json                      # Photoshop UXP 清单
 ├── manifest.webmanifest               # H5 / PWA 清单
